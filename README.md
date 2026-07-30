@@ -1,5 +1,4 @@
 These are some projects to solve real world problems. 
-Here's your Credit project write-up — polished, broken down, no fluff.
 
 1. Credit Card Validity Checker
 
