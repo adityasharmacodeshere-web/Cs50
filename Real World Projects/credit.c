@@ -9,7 +9,7 @@ int main(void)
     {
         number = get_long("Number: ");
     }
-    while (number < 0);
+    while (number<1000000000000 || number>9999999999999999);
 
     long card = number;
     int sum = 0;
