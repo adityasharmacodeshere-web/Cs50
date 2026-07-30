@@ -30,5 +30,5 @@ The first matching pattern determines the label. If no pattern matches despite p
 **4. Verification Methodology**
 The tool has been rigorously tested against sandbox test card numbers provided by PayPal. These numbers adhere to real-world formatting standards while remaining non-functional, making them ideal for validation testing.
 
- Strategic Value  
+ A side note about my project-- 
 This project represents a critical component of modern payment infrastructure. It replicates the client-side validation step used by major processors like Stripe and PayPal, serving as the first checkpoint before a transaction reaches a bank. While the Luhn algorithm effectively detects typographical errors and random digit sequences—a design intended in the 1950s—it is not a security measure against fraud. It is trivial to generate Luhn-valid numbers programmatically. Consequently, real-world payment systems must employ additional layers of security beyond format validation to ensure transaction safety.
