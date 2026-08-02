@@ -1,16 +1,16 @@
 # CS50 Projects
 
-A collection of projects completed while learning C and Python through CS50.
+Projects completed while learning C and Python through CS50.
 
-## Project Focus
+## Repository Space — 100%
 
-- **Credit Card Validator (`credit.c`) — 75%**
-- **Tip Calculator (`tip.py`) — 25%**
+- `credit.c` — **75%**  ███████████████░░░░░
+- `tip.py` — **25%**  █████░░░░░░░░░░░░░
 
-## Credit Card Validator
+## Credit Card Validator — `credit.c`
 
-Validates a credit-card number with Luhn's algorithm and identifies valid American Express, Mastercard, and Visa card numbers.
+A CS50 C program that checks whether a credit-card number is valid. It uses the card's length and starting digits to identify American Express, Mastercard, and Visa, then applies Luhn's algorithm: double every other digit from the second-to-last, add those digits to the untouched digits, and accept the number only when the final total ends in `0`.
 
-## Tip Calculator
+## Tip Calculator — `tip.py`
 
-Prompts for a meal price and tip percentage, converts inputs such as `$50.00` and `15%` into numbers, calculates the tip, and displays the amount to leave.
+A CS50 Python program that asks for the cost of a meal and the tip percentage. It converts values formatted like `$50.00` and `15%` into numbers, calculates the tip, and prints the amount to leave.
